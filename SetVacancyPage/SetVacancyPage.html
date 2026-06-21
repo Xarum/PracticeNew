@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практика</title>
+    <link rel="stylesheet" href="SetVacancyPage.css">
+    <link rel="stylesheet" href="../index.css">
+</head>
+
+<body>
+    <div class="headerDiv">
+        <a href="../index.html"><img src="https://static.tildacdn.com/tild3832-3661-4466-a330-636663303733/-1.png"
+                alt="logo" /></a>
+        <div class="headerItems">
+            <div>О компании</div>
+            <div>Каталог</div>
+            <div>Партнёрам</div>
+            <div><a href="../VacancyPage/Application.html">Вакансии</a></div>
+            <div><a href="../Auth/Auth.html">Авторизоваться</a></div>
+            <div><a href="../PersonalAccount/PersonalAccount.html">Личный кабинет</a></div>
+            <div class="switchTheme">Тема</div>
+        </div>
+        <img src="../images/burger.png" class="burger invert" alt="burger-menu" />
+    </div>
+    <div class="setVacancy">
+        <div class="setVacancyTitle">Отклик на вакансию</div>
+        <div class="setVacancyText">Заполни форму и мы свяжемся с вами в ближайшее время</div>
+        <form>
+            <div class="formFirstLayer">
+                <div class="formItem">
+                    <div class="formItemText">ФИО *</div>
+                    <input type="text" value="Иванов Иван Иванович" readonly>
+                </div>
+                <div class="formItem">
+                    <div class="formItemText">Телефон *</div>
+                    <input type="text" value="+77777777777" readonly>
+                </div>
+            </div>
+            <div class="formSecondLayer">
+                <div class="formItem">
+                    <div class="formItemText">E-mail *</div>
+                    <input type="email" value="example@mail.ru" readonly>
+                </div>
+                <div class="formItem">
+                    <div class="formItemText">Дата рождения</div>
+                    <input type="date" value="2002-01-22" readonly>
+                </div>
+            </div>
+            <div class="formItemText">Резюме *</div>
+            <div class="formFile">
+                <img src="../images/image48.svg" class="invert" alt="document-img">
+                <div class="formFileDiv">
+                    <div class="formFileTitle">Перетащите сюда файл или нажмите для выбора</div>
+                    <div class="formFileText">PDF, DOC, DOCX</div>
+                </div>
+            </div>
+            <div class="formCheck">
+                <input type="checkbox">
+                <div class="formCheckText">Я согласен на <a class="formCheckAgree" href="#">обработку персональных
+                        данных</a></div>
+            </div>
+        </form>
+        <div class="setVacancyButtons">
+            <div class="setVacancyCancelDiv"><a href="../SelectedCardPage/SelectedCardPage.html"><span
+                        class="setVacancyCancel">Отмена</span></a></div>
+            <div class="setVacancySubmitDiv"><span class="setVacancySubmit">Отправить отклик</span></div>
+        </div>
+    </div>
+    <footer>
+        <div class="footerDiv">
+            <img class="footerImg" src="https://static.tildacdn.com/tild3832-3661-4466-a330-636663303733/-1.png"
+                alt="footer-logo" />
+            <div class="footerCol">
+                <div class="footerColTitle">Навигация</div>
+                <div class="footerColItems">
+                    <div class="footerColItem">О компании</div>
+                    <div class="footerColItem">Каталог</div>
+                    <div class="footerColItem">Авторизация</div>
+                    <div class="footerColItem">Личный кабинет</div>
+                </div>
+            </div>
+            <div class="footerCol">
+                <div class="footerColTitle">Контактные данные</div>
+                <div class="footerColItems">
+                    <div class="footerColItem">+77777777777</div>
+                    <div class="footerColItem">example@mail.ru</div>
+                    <div class="footerColItem">г. Абакан ул. Пушкина 196л</div>
+                </div>
+            </div>
+            <div class="footerCol">
+                <div class="footerColTitle">Полезные ссылки</div>
+                <div class="footerColItems">
+                    <div class="footerColItem">О нас</div>
+                    <div class="footerColItem">Контакты</div>
+                    <div class="footerColItem">Клиентам</div>
+                    <div class="footerColItem">Партнёрам</div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../script.js"></script>
+</body>
+
+</html>

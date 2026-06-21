@@ -1,0 +1,468 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mainPADiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 69%;
+    margin: auto;
+    gap: 10px
+}
+
+.mainPADivFirstLayer,
+.mainPADivSecondLayer {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    width: 100%;
+}
+
+.profile__DescItem {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    font-size: 22px;
+}
+
+.profile__Desc {
+    display: flex;
+    flex-direction: column;
+    gap: 20px
+}
+
+.profile__DescItem span {
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.profile__Title {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    gap: 15px;
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 5%;
+}
+
+.profile__Title img {
+    width: 60px;
+    height: 60px;
+}
+
+.profile__Div {
+    border: 1px solid var(--text-color);
+    padding: 20px;
+    border-radius: 14px;
+    width: 40%;
+}
+
+.myDocuments__Div {
+    border: 1px solid var(--text-color);
+    border-radius: 14px;
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px
+}
+
+.myDocuments__Title {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    gap: 5px
+}
+
+.myDocuments__Title img {
+    width: 60px;
+    height: 60px;
+}
+
+.myDocuments__Title div {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.setDocuments {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: end;
+    gap: 20px
+}
+
+.setDocuments__Text {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.setDocuments__SettedText {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.setDocuments__SettedDocumentDiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--text-color);
+    padding: 10px
+}
+
+.setDocuments__DateDownloads {
+    display: flex;
+    align-items: center;
+    gap: 50px
+}
+
+.setDocuments__DateDownloads img {
+    height: 24px;
+    width: 24px;
+}
+
+.setDocuments__SettedDocumentAbout {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px
+}
+
+.setDocuments__SettedDocumentAbout img {
+    width: 37px;
+    height: 37px;
+}
+
+.setDocuments__SettedDocumentAboutName {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.setDocuments__Date {
+    font-size: 19;
+    font-weight: 600;
+}
+
+.setDocuments__SettedDocumentWrapperDiv {
+    display: flex;
+    flex-direction: column;
+    gap: 5px
+}
+
+.myVacancies__Div {
+    border: 1px solid var(--text-color);
+    border-radius: 14px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+    margin: auto;
+    margin-bottom: 20px;
+}
+
+.myVacancies__Title {
+    display: flex;
+    flex-direction: row;
+    align-items: end;
+    gap: 5px;
+}
+
+.myVacancies__Title img {
+    width: 60px;
+    height: 60px;
+}
+
+.myVacancies__Title div {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.myVacancies__VacancyDiv {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid var(--text-color);
+    padding: 10px;
+}
+
+.myVacancies__VacancyFile {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 5px;
+}
+
+.myVacancies__VacancyFileDiv {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.myVacancies__VacancyFileDiv img {
+    height: 24px;
+    width: 24px;
+}
+
+.myVacancies__VacancyFile img {
+    width: 24px;
+    height: 24px;
+}
+
+.myVacancies__VacancyTitleText {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.myVacancies__VacancyTitle {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+}
+
+.myVacancies__VacancyFileText {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.myVacancies__VacancyStatusPending {
+    width: 20%;
+    text-align: center;
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+.myVacancies__VacancyStatusDeclined {
+    padding: 10px 30px;
+    border-radius: 30px;
+}
+
+.myVacancies__VacanciesWrapperDiv {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 5px
+}
+
+.myVacancies__VacancyTypeTd {
+    width: 10%;
+}
+
+.myVacancies__VacancyTitleTd {
+    display: flex;
+}
+
+.myVacancies__VacancyImgTd img {
+    height: 24px;
+    width: 24px;
+}
+
+.myVacancies__VacancyImgTd {
+    width: 5%;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+table td {
+    padding: 10px;
+}
+
+.myVacancies__VacancyTr {
+    border: 1px solid var(--text-color);
+}
+
+body {
+    background-color: var(--main-color);
+    color: var(--text-color)
+}
+
+.setDocuments__Button,
+.setDocuments__TypeDiv select,
+.setDocuments__FileDiv input {
+    padding: 10px 20px;
+    background-color: var(--main-color);
+    color: var(--text-color);
+    border: 1px solid var(--text-color);
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.setDocuments__Button {
+    padding: 13px 20px;
+}
+
+footer {
+    border-top: 1px solid var(--border-light);
+    width: 100%;
+}
+
+.footerDiv {
+    width: 65%;
+    margin: auto;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 30px;
+    flex-direction: row;
+    padding: 10px 0px;
+    font-size: 20px;
+    flex-wrap: wrap;
+}
+
+.footerColTitle {
+    font-weight: bold;
+    font-family: 'Roboto';
+}
+
+.footerColItems {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    gap: 5px;
+}
+
+.footerImg {
+    width: 150px;
+    height: 125px;
+}
+
+@media screen and (max-width: 1200px) {
+    .footerImg {
+        display: none;
+    }
+
+    .footerDiv {
+        width: 95%;
+        align-items: start;
+        justify-content: center;
+        margin: auto;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    footer {
+        position: static;
+        bottom: auto;
+        left: auto;
+    }
+
+    .footerDiv {
+        width: 95%;
+        align-items: start;
+        justify-content: start;
+        margin: auto;
+        flex-direction: column;
+    }
+
+    .footerColItems {
+        text-align: left;
+    }
+
+    .footerColTitle {
+        text-align: left;
+    }
+}
+
+@media screen and (max-width: 1310px) {
+
+    .mainPADivFirstLayer,
+    .mainPADivSecondLayer {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .profile__Div {
+        width: 100%;
+    }
+
+    .myDocuments__Div {
+        width: 100%;
+    }
+
+    .setDocuments__DateDownloads {
+        gap: 30px
+    }
+
+    .setDocuments {
+        display: flex;
+        flex-direction: column;
+        align-items: normal;
+    }
+
+    .myVacancies__VacancyTr {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .myVacancies__VacancyTypeTd {
+        display: none;
+    }
+
+    .myVacancies__VacancyImgTd {
+        display: none;
+    }
+
+    .myVacancies__VacancyFileDiv {
+        display: none;
+    }
+
+    .onCheck {
+        display: none;
+    }
+
+    .hiddeCheck {
+        display: none;
+    }
+
+    table {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .setDocuments__Button {
+        padding: 20px 0px;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .setDocuments__SettedDocumentDiv {
+        display: flex;
+        flex-direction: column;
+        gap: 10px
+    }
+
+    .mainPADiv {
+        width: 80%;
+        margin: 0;
+        margin-left: 20px;
+    }
+
+    .setDocuments__DateDownloads {
+        display: none;
+    }
+
+    .profile__DescItem span {
+        text-align: right;
+    }
+
+    .profile__DescItemSub {
+        display: flex;
+        align-items: end;
+        justify-content: flex-end;
+    }
+
+    .myVacancies__Title {
+        align-items: center;
+    }
+}

@@ -1,0 +1,247 @@
+.setVacancy {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 24px;
+    border: 2px solid var(--text-color);
+    border-radius: 15px;
+    width: 65%;
+    margin: auto;
+    padding: 20px;
+}
+
+.setVacancyTitle {
+    font-size: 48px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px
+}
+
+.formFirstLayer,
+.formSecondLayer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.formFile {
+    border: 1px solid var(--border-light);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    gap: 20px;
+    cursor: pointer;
+}
+
+.formFileDiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.formItemText {
+    font-weight: bold;
+}
+
+.formItem input {
+    border: 1px solid var(--border-light);
+    border-radius: 15px;
+    padding: 10px;
+    width: 80%;
+    font-size: 20px;
+    color: rgb(153, 153, 153);
+}
+
+.formItem {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.formFile img {
+    width: 60px;
+    height: 60px;
+}
+
+.formCheck {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+}
+
+.formCheckAgree {
+    color: var(--text-color);
+    font-weight: bold;
+}
+
+.formCheckAgree:hover {
+    color: var(--border-light);
+}
+
+.setVacancyButtons {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: end;
+}
+
+.setVacancyCancel {
+    border: 1px solid var(--border-light);
+    color: var(--text-color);
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.setVacancySubmit {
+    border: 1px solid var(--main-color);
+    background-color: var(--sub-color);
+    color: var(--main-color);
+    font-size: 20px;
+    font-weight: bold;
+    padding: 10px 25px;
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.formFileTitle {
+    font-weight: bold;
+}
+
+body {
+    background-color: var(--main-color);
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer {
+    border-top: 1px solid var(--border-light);
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+}
+
+.footerDiv {
+    width: 65%;
+    margin: auto;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 30px;
+    flex-direction: row;
+    padding: 10px 0px;
+    font-size: 20px;
+    flex-wrap: wrap;
+}
+
+.footerColTitle {
+    font-weight: bold;
+    font-family: 'Roboto';
+}
+
+.footerColItems {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    gap: 5px;
+}
+
+.footerImg {
+    width: 150px;
+    height: 125px;
+}
+.setVacancyCancel:hover, .setVacancySubmit:hover {
+    background-color: var(--text-color);
+    color: var(--main-color)
+}
+
+@media screen and (max-width: 1200px) {
+    .footerImg {
+        display: none;
+    }
+
+    .setVacancy {
+        margin-bottom: 20px;
+    }
+
+    .footerDiv {
+        width: 95%;
+        align-items: start;
+        justify-content: center;
+        margin: auto;
+    }
+
+    footer {
+        position: static;
+        bottom: auto;
+        left: auto;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .footerDiv {
+        width: 95%;
+        align-items: start;
+        justify-content: start;
+        margin: auto;
+        flex-direction: column;
+    }
+
+    .footerColItems {
+        text-align: left;
+    }
+
+    .footerColTitle {
+        text-align: left;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .setVacancy {
+        margin-top: 20px;
+        width: 85%;
+        margin-bottom: 20px;
+    }
+
+    .formFirstLayer,
+    .formSecondLayer {
+        flex-direction: column;
+    }
+
+    .formItem {
+        width: 100%;
+    }
+
+    .formItem input {
+        width: 90%;
+    }
+
+    .formFile {
+        align-items: center;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .formFile {
+        align-items: center;
+    }
+
+    .setVacancyButtons {
+        flex-direction: column;
+        gap: 20px;
+    }
+}

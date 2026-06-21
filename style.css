@@ -1,0 +1,430 @@
+header {
+    background-color: gray;
+    margin-bottom: 20px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: url(https://static.tildacdn.com/tild6638-6262-4633-b632-306237663161/DSC08770jpg111.jpg);
+    background-size: cover;
+    background-position: center;
+    filter: blur(8px);
+    z-index: 0;
+}
+
+.slider {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    min-height: 40vh;
+}
+
+.sliderArrowPrev,
+.sliderArrowNext {
+    font-size: 60px;
+    cursor: pointer;
+}
+
+.mainTitle {
+    font-weight: bold;
+    font-size: 52px;
+    border-bottom: 8px solid var(--bonus-color);
+    font-family: 'Roboto';
+}
+
+.mainTitleDiv {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.mainVacancies {
+    margin-bottom: 50px;
+}
+
+.mainVacanciesList {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.mainVacanciesItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+    border: 2px solid var(--border-light);
+    border-radius: 10px;
+    padding: 30px;
+    width: 17%;
+}
+
+.mainVacanciesItem img {
+    width: 105px;
+    height: 105px;
+}
+
+.mainVacanciesItem__Title {
+    font-weight: bold;
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mainVacanciesItem__Salary {
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+}
+
+.mainVacanciesItem__Type {
+    font-size: 24px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 15px;
+}
+
+.mainVacanciesItem__Button {
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    border: 2px solid var(--border-light);
+    font-family: Arial, Helvetica, sans-serif;
+    transition: 0.2s;
+}
+.mainVacanciesItem__Button:hover {
+    background-color: var(--text-color);
+    color: var(--main-color)
+}
+
+.advantagesList {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.advantageItemTitle {
+    font-weight: bold;
+    font-size: 28px;
+    font-family: 'Roboto';
+}
+
+.advantageItemText {
+    font-size: 28px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.advantageItem {
+    width: 18%;
+    border-radius: 10px;
+    padding: 20px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+}
+
+.advantageItem img {
+    width: 105px;
+    height: 105px;
+}
+
+.advantageItemDesc {
+    display: flex;
+    flex-direction: column;
+}
+
+.chooseUs {
+    margin-bottom: 50px;
+}
+
+.mainAboutDiv {
+    width: 100%;
+    border: 1px solid var(--border-light);
+    border-radius: 15px;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+
+.mainAboutImgDiv {
+    width: 40%;
+    min-height: 400px;
+    background-color: #414141;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    background-image: url(images/mkk.jpg);
+    background-repeat: no-repeat;
+    /* Не повторять */
+    background-size: cover;
+    /* Растянуть на весь блок */
+    background-position: center;
+    /* Центрировать */
+}
+
+.mainAboutImgDiv img {
+    width: 100%;
+    height: 100%;
+}
+
+.mainAboutDescDiv {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 10px 0px;
+    padding-left: 50px;
+    width: 65%;
+}
+
+.mainAboutDescTitle {
+    font-weight: bold;
+    font-size: 48px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.mainAboutDescText {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    width: 85%;
+    padding-bottom: 30px;
+}
+
+.mainAboutDescButton {
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+footer {
+    border-top: 1px solid var(--border-light);
+}
+
+.footerDiv {
+    width: 65%;
+    margin: auto;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 30px;
+    flex-direction: row;
+    padding: 10px 0px;
+    font-size: 20px;
+    flex-wrap: wrap;
+}
+
+.footerColTitle {
+    font-weight: bold;
+    font-family: 'Roboto';
+}
+
+.footerColItems {
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    gap: 5px;
+}
+
+.footerImg {
+    width: 150px;
+    height: 125px;
+}
+
+body {
+    background-color: var(--main-color);
+    color: var(--text-color);
+}
+
+.invertArrow {
+    filter: brightness(0) invert(1);
+    transition: 0.1s;
+}
+
+.invertArrowLeft {
+    transform: scaleX(-1);
+}
+a {
+    color: var(--text-color)
+}
+a:hover {
+    color: var(--border-light)
+}
+
+@media screen and (max-width: 1400px) {
+    main {
+        width: 100%;
+    }
+
+    .mainVacanciesList,
+    .advantagesList,
+    .mainAboutDiv {
+        width: 95%;
+        margin: auto;
+    }
+
+    .mainVacanciesItem,
+    .advantageItem {
+        width: 20%;
+        padding: 20px 15px;
+    }
+
+    footer {
+        margin-top: 20px;
+    }
+
+    .sliderArrowNext,
+    .sliderArrowPrev {
+        display: none;
+    }
+
+    .advantageItem {
+        flex-wrap: wrap;
+    }
+}
+
+@media screen and (max-width: 1200px) {
+
+    .mainVacanciesList,
+    .advantagesList {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        margin-top: 20px;
+    }
+
+    .mainVacanciesItem,
+    .advantageItem {
+        width: 80%;
+        padding: 20px 15px;
+    }
+
+    footer {
+        margin-top: 20px;
+    }
+
+    .mainAboutDiv {
+        width: 80%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .mainAboutImgDiv {
+        width: 100%;
+        border-bottom-left-radius: 0px;
+        border-top-right-radius: 15px;
+        height: 600px;
+    }
+
+    .mainAboutDescDiv {
+        width: 95%;
+        padding-left: 0px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        padding-left: 10px;
+    }
+
+    .mainAboutDescText {
+        width: 100%;
+        padding-bottom: 0px;
+    }
+
+    .footerImg {
+        display: none;
+    }
+
+    .mainTitleDiv {
+        width: 95%;
+        margin: auto;
+    }
+
+    .mainAboutDescTitle {
+        font-size: 40px;
+    }
+
+    .footerDiv {
+        width: 95%;
+        align-items: start;
+        justify-content: center;
+        margin: auto;
+    }
+}
+
+@media screen and (max-width: 770px) {
+    .advantageItem {
+        flex-wrap: nowrap;
+    }
+
+    .mainTitle {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .mainAboutImgDiv {
+        height: 300px;
+        min-height: 0;
+    }
+}
+
+@media screen and (max-width: 400px) {
+    .advantageItem {
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .footerImg {
+        display: none;
+    }
+
+    .mainTitleDiv {
+        width: 95%;
+        margin: auto;
+    }
+
+    .mainAboutDescTitle {
+        font-size: 36px;
+    }
+
+    .footerDiv {
+        width: 95%;
+        align-items: start;
+        justify-content: start;
+        margin: auto;
+    }
+
+    .slider {
+        padding: 5px;
+    }
+
+    .footerColItems {
+        text-align: left;
+    }
+
+    .footerColTitle {
+        text-align: left;
+    }
+
+}

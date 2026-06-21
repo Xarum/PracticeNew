@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="PersonalAccount.css">
+    <link rel="stylesheet" href="../index.css">
+</head>
+
+<body>
+    <div class="headerDiv">
+        <a href="../index.html"><img src="https://static.tildacdn.com/tild3832-3661-4466-a330-636663303733/-1.png"
+                alt="logo" /></a>
+        <div class="headerItems">
+            <div>О компании</div>
+            <div>Каталог</div>
+            <div>Партнёрам</div>
+            <div><a href="../VacancyPage/Application.html">Вакансии</a></div>
+            <div><a href="../Auth/Auth.html">Авторизоваться</a></div>
+            <div><a href="../PersonalAccount/PersonalAccount.html">Личный кабинет</a></div>
+            <div class="switchTheme">Тема</div>
+        </div>
+        <img src="../images/burger.png" class="burger invert" alt="burger-menu" />
+    </div>
+    <div class='aboutDiv'>
+        <span>Личный кабинет</span>
+        <p class='aboutDesc'>Управляйте своими данными, документами и заявками</p>
+    </div>
+    <div class="mainPADiv">
+        <div class="mainPADivFirstLayer">
+            <div class="profile__Div">
+                <div class="profile__Title">
+                    <img src="../images/image47.svg" class="invert" alt="people-img" />
+                    <div>Профиль</div>
+                </div>
+                <div class="profile__Desc">
+                    <div class="profile__DescItem">
+                        <div>ФИО</div>
+                        <div class="profile__DescItemSub"><span>Иванов Иван Иванович</span>
+                        </div>
+                    </div>
+                    <div class="profile__DescItem">
+                        <div>Дата рождения</div>
+                        <div><span>22.01.2002</span></div>
+                    </div>
+                    <div class="profile__DescItem">
+                        <div>Email</div>
+                        <div><span>example@mail.ru</span></div>
+                    </div>
+                    <div class="profile__DescItem">
+                        <div>Телефон</div>
+                        <div><span>+79991486767</span></div>
+                    </div>
+                    <div class="profile__DescItem">
+                        <div>Telegram</div>
+                        <div><span>@examplee</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="myDocuments__Div">
+                <div class="myDocuments__Title">
+                    <img src="../images/image48.svg" class="invert" alt="documents-img" />
+                    <div>Мои документы</div>
+                </div>
+                <div class="setDocuments">
+                    <div class="setDocuments__TypeDiv">
+                        <div class="setDocuments__Text">Тип документа</div>
+                        <select>
+                            <option>Выберите документ</option>
+                        </select>
+                    </div>
+                    <div class="setDocuments__FileDiv">
+                        <div class="setDocuments__Text">Файл</div>
+                        <input type="file"></input>
+                    </div>
+                    <button class="setDocuments__Button">Добавить документ</button>
+                </div>
+                <div class="setDocuments__SettedText">Прикреплённые документы</div>
+                <div class="setDocuments__SettedDocumentWrapperDiv">
+                    <div class="setDocuments__SettedDocumentDiv">
+                        <div class="setDocuments__SettedDocumentAbout">
+                            <img src="../images/image54.svg" class="invert" alt="document-img" />
+                            <div>
+                                <div class="setDocuments__SettedDocumentAboutName">Паспорт</div>
+                                <div class="setDocuments__SettedDocumentAboutDocument">паспорт.pdf</div>
+                            </div>
+                        </div>
+                        <div class="setDocuments__DateDownloads">
+                            <div class="setDocuments__Date">20.05.2024</div>
+                            <img src="../images/image55.svg" class="invert" alt="download-img" />
+                            <img src="../images/image56.svg" class="invert" alt="delete-img" />
+                        </div>
+                    </div>
+                    <div class="setDocuments__SettedDocumentDiv">
+                        <div class="setDocuments__SettedDocumentAbout">
+                            <img src="../images/image54.svg" class="invert" alt="document-img" />
+                            <div>
+                                <div class="setDocuments__SettedDocumentAboutName">СНИЛС</div>
+                                <div class="setDocuments__SettedDocumentAboutDocument">снилс.pdf</div>
+                            </div>
+                        </div>
+                        <div class="setDocuments__DateDownloads">
+                            <div class="setDocuments__Date">18.05.2024</div>
+                            <img src="../images/image55.svg" class="invert" alt="download-img" />
+                            <img src="../images/image56.svg" class="invert" alt="delete-img" />
+                        </div>
+                    </div>
+                    <div class="setDocuments__SettedDocumentDiv">
+                        <div class="setDocuments__SettedDocumentAbout">
+                            <img src="../images/image54.svg" class="invert" alt="document-img" />
+                            <div>
+                                <div class="setDocuments__SettedDocumentAboutName">Диплом</div>
+                                <div class="setDocuments__SettedDocumentAboutDocument">диплом.pdf</div>
+                            </div>
+                        </div>
+                        <div class="setDocuments__DateDownloads">
+                            <div class="setDocuments__Date">19.05.2024</div>
+                            <img src="../images/image55.svg" class="invert" alt="download-img" />
+                            <img src="../images/image56.svg" class="invert" alt="delete-img" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="mainPADivSecondLayer">
+            <div class="myVacancies__Div">
+                <div class="myVacancies__Title">
+                    <img src="../images/image48.svg" class="invert" alt="documents-img" />
+                    <div>Мои заявления</div>
+                </div>
+                <div class="myVacancies__VacanciesWrapperDiv">
+                    <table>
+                        <tr class='myVacancies__VacancyTr'>
+                            <td class='myVacancies__VacancyTypeTd'>Трудоустройство</td>
+                            <td class='myVacancies__VacancyTitleTd'>
+                                <div class="myVacancies__VacancyTitle">
+                                    <div class="myVacancies__VacancyTitleText">Frontend Developer</div>
+                                    <div>Отправлено: 25.05.2024</div>
+                                </div>
+                            </td>
+                            <td class="onCheck">На рассмотрении</td>
+                            <td class="hiddeCheck">
+                                <div class="myVacancies__VacancyFileDiv">
+                                    <div class="myVacancies__VacancyFile">
+                                        <img src="../images/image48.svg" class="invert" alt="document-img" />
+                                        <div>
+                                            <div class="myVacancies__VacancyFileText">Резюме.pdf</div>
+                                            <div>120 КБ</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class='myVacancies__VacancyImgTd'><img src="../images/image55.svg" class="invert" alt="download-img" />
+                            </td>
+                            <td class='myVacancies__VacancyImgTd'><img src="../images/image67.svg" class="invert" alt="morebtn-img" />
+                            </td>
+                        </tr>
+                        <tr class='myVacancies__VacancyTr'>
+                            <td class='myVacancies__VacancyTypeTd'>Трудоустройство</td>
+                            <td class='myVacancies__VacancyTitleTd'>
+                                <div class="myVacancies__VacancyTitle">
+                                    <div class="myVacancies__VacancyTitleText">Frontend Developer</div>
+                                    <div>Отправлено: 25.05.2024</div>
+                                </div>
+                            </td>
+                            <td class="onCheck">На рассмотрении</td>
+                            <td class="hiddeCheck">
+                                <div class="myVacancies__VacancyFileDiv">
+                                    <div class="myVacancies__VacancyFile">
+                                        <img src="../images/image48.svg" class="invert" alt="document-img" />
+                                        <div>
+                                            <div class="myVacancies__VacancyFileText">Резюме.pdf</div>
+                                            <div>120 КБ</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class='myVacancies__VacancyImgTd'><img src="../images/image55.svg" class="invert" alt="download-img" />
+                            </td>
+                            <td class='myVacancies__VacancyImgTd'><img src="../images/image67.svg" class="invert" alt="morebtn-img" />
+                            </td>
+                        </tr>
+                        <tr class='myVacancies__VacancyTr'>
+                            <td class='myVacancies__VacancyTypeTd'>Трудоустройство</td>
+                            <td class='myVacancies__VacancyTitleTd'>
+                                <div class="myVacancies__VacancyTitle">
+                                    <div class="myVacancies__VacancyTitleText">Frontend Developer</div>
+                                    <div>Отправлено: 25.05.2024</div>
+                                </div>
+                            </td>
+                            <td class="onCheck">На рассмотрении</td>
+                            <td class="hiddeCheck">
+                                <div class="myVacancies__VacancyFileDiv">
+                                    <div class="myVacancies__VacancyFile">
+                                        <img src="../images/image48.svg" class="invert" alt="document-img" />
+                                        <div>
+                                            <div class="myVacancies__VacancyFileText">Резюме.pdf</div>
+                                            <div>120 КБ</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </td>
+                            <td class='myVacancies__VacancyImgTd'><img src="../images/image55.svg" class="invert" alt="download-img" />
+                            </td>
+                            <td class='myVacancies__VacancyImgTd'><img src="../images/image67.svg" class="invert" alt="morebtn-img" />
+                            </td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <div class="footerDiv">
+            <img class="footerImg" src="https://static.tildacdn.com/tild3832-3661-4466-a330-636663303733/-1.png"
+                alt="footer-logo" />
+            <div class="footerCol">
+                <div class="footerColTitle">Навигация</div>
+                <div class="footerColItems">
+                    <div class="footerColItem">О компании</div>
+                    <div class="footerColItem">Каталог</div>
+                    <div class="footerColItem">Авторизация</div>
+                    <div class="footerColItem">Личный кабинет</div>
+                </div>
+            </div>
+            <div class="footerCol">
+                <div class="footerColTitle">Контактные данные</div>
+                <div class="footerColItems">
+                    <div class="footerColItem">+77777777777</div>
+                    <div class="footerColItem">example@mail.ru</div>
+                    <div class="footerColItem">г. Абакан ул. Пушкина 196л</div>
+                </div>
+            </div>
+            <div class="footerCol">
+                <div class="footerColTitle">Полезные ссылки</div>
+                <div class="footerColItems">
+                    <div class="footerColItem">О нас</div>
+                    <div class="footerColItem">Контакты</div>
+                    <div class="footerColItem">Клиентам</div>
+                    <div class="footerColItem">Партнёрам</div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="../script.js"></script>
+</body>
+
+</html>

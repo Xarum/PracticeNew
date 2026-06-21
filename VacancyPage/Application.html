@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вакансии</title>
+  <link rel="stylesheet" href="Application.css">
+  <link rel="stylesheet" href="../index.css">
+</head>
+
+<body>
+  <div class="headerDiv">
+    <a href="../index.html"><img src="https://static.tildacdn.com/tild3832-3661-4466-a330-636663303733/-1.png"
+        alt="logo" /></a>
+    <div class="headerItems">
+      <div>О компании</div>
+      <div>Каталог</div>
+      <div>Партнёрам</div>
+      <div><a href="../VacancyPage/Application.html">Вакансии</a></div>
+      <div><a href="../Auth/Auth.html">Авторизоваться</a></div>
+      <div><a href="../PersonalAccount/PersonalAccount.html">Личный кабинет</a></div>
+      <div class="switchTheme">Тема</div>
+    </div>
+    <img src="../images/burger.png" class="burger invert" alt="burger-menu" />
+  </div>
+  <div class='aboutDiv'>
+    <span>Вакансии</span>
+    <p class='aboutDesc'>Станьте частью дружной семьи мясоконсервного комбината и откройте новые горизноты</p>
+  </div>
+  <div class="sortPanel">
+    <label>Сортировка:</label>
+    <select class="sortSelect">
+      <option value="default">По умолчанию</option>
+      <option value="salary-asc">По зарплате ↑</option>
+      <option value="salary-desc">По зарплате ↓</option>
+      <option value="title-asc">По названию А→Я</option>
+      <option value="title-desc">По названию Я→А</option>
+      <option value="hours-asc">По часам ↑</option>
+      <option value="hours-desc">По часам ↓</option>
+    </select>
+  </div>
+  <div class="vacancy">
+    <div class='positionsList'>
+      <h2>Практика для студентов</h2>
+      <div class="cardItem">
+        <div class='subCardDiv'>
+          <div class="cardDetails">
+            <span class='cardDetailsTitle'>Backend Developer</span>
+            <p class='cardDetailsDep'>IT отдел</p>
+            <div class='cardDetails__extended'>
+              <div class='cardDetails__salary'>
+                <img src="../images/image42.svg" class="invert" alt="salary-img" />От 800000 руб
+              </div>
+              <div class='cardDetails__workHours'>
+                <img src="../images/image14.svg" class="invert" alt="workHours-img" />Рабочие часы: 40
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class='cardItemButtonDiv'>
+          <button class='cardItemButton'
+            onclick="location.href='../SelectedCardPage/SelectedCardPage.html'">Откликнуться</button>
+        </div>
+      </div>
+
+      <div class="cardItem">
+        <div class='subCardDiv'>
+          <div class="cardDetails">
+            <span class='cardDetailsTitle'>Менеджер продаж</span>
+            <p class='cardDetailsDep'>Продажи</p>
+            <div class='cardDetails__extended'>
+              <div class='cardDetails__salary'>
+                <img src="../images/image42.svg" class="invert" alt="salary-img" />От 350000 руб
+              </div>
+              <div class='cardDetails__workHours'>
+                <img src="../images/image14.svg" class="invert" alt="workHours-img" />Рабочие часы: 24
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class='cardItemButtonDiv'>
+          <button class='cardItemButton'
+            onclick="location.href='../SelectedCardPage/SelectedCardPage.html'">Откликнуться</button>
+        </div>
+      </div>
+
+      <div class="cardItem">
+        <div class='subCardDiv'>
+          <div class="cardDetails">
+            <span class='cardDetailsTitle'>Frontend Developer</span>
+            <p class='cardDetailsDep'>Производство</p>
+            <div class='cardDetails__extended'>
+              <div class='cardDetails__salary'>
+                <img src="../images/image42.svg" class="invert" alt="salary-img" />От 250000 руб
+              </div>
+              <div class='cardDetails__workHours'>
+                <img src="../images/image14.svg" class="invert" alt="workHours-img" />Рабочие часы: 36
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class='cardItemButtonDiv'>
+          <button class='cardItemButton'
+            onclick="location.href='../SelectedCardPage/SelectedCardPage.html'">Откликнуться</button>
+        </div>
+      </div>
+
+      <div class="cardItem">
+        <div class='subCardDiv'>
+          <div class="cardDetails">
+            <span class='cardDetailsTitle'>DevOps Engineer</span>
+            <p class='cardDetailsDep'>IT отдел</p>
+            <div class='cardDetails__extended'>
+              <div class='cardDetails__salary'>
+                <img src="../images/image42.svg" class="invert" alt="salary-img" />От 600000 руб
+              </div>
+              <div class='cardDetails__workHours'>
+                <img src="../images/image14.svg" class="invert" alt="workHours-img" />Рабочие часы: 40
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class='cardItemButtonDiv'>
+          <button class='cardItemButton'
+            onclick="location.href='../SelectedCardPage/SelectedCardPage.html'">Откликнуться</button>
+        </div>
+      </div>
+    </div>
+    <div class='practiceList'>
+      <h2>Практика для студентов</h2>
+      <div class="cardItem">
+        <div class='subCardDiv'>
+          <div class="cardDetails">
+            <span class='cardDetailsTitle'>Практика</span>
+            <p class='cardDetailsDep'>Производство</p>
+            <div class='cardDetails__extended'>
+              <div class='cardDetails__salary'><img src="../images/image42.svg" class="invert"
+                  alt="practice-img" />Очная форма занятости
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class='cardItemButtonDiv'>
+          <button class='cardItemButton'
+            onclick="location.href='../SelectedPracticeCardPage/SelectedPracitceCardPage.html'">Подписаться</button>
+        </div>
+      </div>
+      <div class="cardItem">
+        <div class='subCardDiv'>
+          <div class="cardDetails">
+            <span class='cardDetailsTitle'>Практика</span>
+            <p class='cardDetailsDep'>Производство</p>
+            <div class='cardDetails__extended'>
+              <div class='cardDetails__salary'><img src="../images/image42.svg" class="invert"
+                  alt="practice-img" />Очная форма занятости
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class='cardItemButtonDiv'>
+          <button class='cardItemButton'>Подписаться</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="footerDiv">
+      <img class="footerImg" src="https://static.tildacdn.com/tild3832-3661-4466-a330-636663303733/-1.png"
+        alt="footer-logo" />
+      <div class="footerCol">
+        <div class="footerColTitle">Навигация</div>
+        <div class="footerColItems">
+          <div class="footerColItem">О компании</div>
+          <div class="footerColItem">Каталог</div>
+          <div class="footerColItem">Авторизация</div>
+          <div class="footerColItem">Личный кабинет</div>
+        </div>
+      </div>
+      <div class="footerCol">
+        <div class="footerColTitle">Контактные данные</div>
+        <div class="footerColItems">
+          <div class="footerColItem">+77777777777</div>
+          <div class="footerColItem">example@mail.ru</div>
+          <div class="footerColItem">г. Абакан ул. Пушкина 196л</div>
+        </div>
+      </div>
+      <div class="footerCol">
+        <div class="footerColTitle">Полезные ссылки</div>
+        <div class="footerColItems">
+          <div class="footerColItem">О нас</div>
+          <div class="footerColItem">Контакты</div>
+          <div class="footerColItem">Клиентам</div>
+          <div class="footerColItem">Партнёрам</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+
+</html>
